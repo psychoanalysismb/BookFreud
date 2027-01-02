@@ -126,10 +126,10 @@
                 </h1>
                 
                 <p class="font-serif text-lg sm:text-xl text-walnutLight/90 max-w-2xl mx-auto leading-relaxed mb-4 italic">
-                    「一本書就像一把斧頭，劈開我們心中那片冰封的海。」
+                    「用我們的語言，理解、思考與述說台灣在地的社會文化。」
                 </p>
                 <p class="text-sm sm:text-base text-walnutLight/80 max-w-2xl mx-auto leading-relaxed mb-10">
-                    在獨立書店的燈光與圖書館的靜謐裡，邀請精神分析師與臨床工作者走入日常，陪你透過一本書的文字，重新聆聽夢境、渴望、失落與內在的微小回聲。
+                    在獨立書店的燈光與圖書館的靜謐裡，邀請精神分析師與心理專業工作者走入日常，陪你透過一本書的文字，重新聆聽夢境、渴望、失落與內在的微小回聲。
                 </p>
 
                 <div class="flex flex-wrap items-center justify-center gap-4">
